@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d55d9">
+  <meta name="description" content="KELAS 8I TMC — Tugas, Materi, dan Catatan kelas 8I.">
+  <title>KELAS 8I TMC — Tugas, Materi, dan Catatan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="accessScreen" class="access-screen">
+    <div class="access-decoration decor-one">✦</div>
+    <div class="access-decoration decor-two">✿</div>
+    <section class="access-card" aria-labelledby="accessTitle">
+      <div class="brand-mark large-mark"><span>8I</span><i>✦</i></div>
+      <p class="eyebrow">RUANG DIGITAL KELAS</p>
+      <h1 id="accessTitle">KELAS 8I <span>TMC</span></h1>
+      <p class="access-subtitle">Tugas, Materi, dan Catatan</p>
+      <div class="access-illustration" aria-hidden="true">
+        <div class="book book-back"></div><div class="book book-front"><b>8I</b><small>LET'S LEARN!</small></div>
+        <span class="spark spark-a">✦</span><span class="spark spark-b">✧</span><span class="spark spark-c">●</span>
+      </div>
+      <p class="access-copy">Satu tempat untuk menemukan tugas, materi, dan catatan kelas.</p>
+      <form id="accessForm" class="access-form">
+        <label for="classCode">Kode akses kelas</label>
+        <div class="input-with-icon"><span>🔐</span><input id="classCode" autocomplete="off" placeholder="Masukkan kode kelas" required></div>
+        <p id="accessError" class="form-error" role="alert"></p>
+        <button class="btn btn-primary btn-full" type="submit">Masuk ke kelas <span>→</span></button>
+      </form>
+      <p class="access-footnote">Khusus untuk siswa kelas 8I</p>
+    </section>
+    <p class="access-tagline">Tidak hadir bukan berarti tertinggal. ♡</p>
+  </div>
+
+  <div id="app" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#beranda" data-page="beranda">
+        <div class="brand-mark"><span>8I</span><i>✦</i></div>
+        <div><strong>KELAS 8I <em>TMC</em></strong><small>Tugas, Materi, dan Catatan</small></div>
+      </a>
+      <div class="sidebar-label">MENU UTAMA</div>
+      <nav class="side-nav" aria-label="Navigasi utama">
+        <button class="nav-link active" data-page="beranda"><span class="nav-icon">⌂</span> Beranda</button>
+        <button class="nav-link" data-page="mapel"><span class="nav-icon">▦</span> Mata Pelajaran</button>
+        <button class="nav-link" data-page="tugas"><span class="nav-icon">☑</span> Tugas</button>
+        <button class="nav-link" data-page="materi"><span class="nav-icon">▤</span> Materi & Catatan</button>
+        <button class="nav-link" data-page="kalender"><span class="nav-icon">▦</span> Kalender</button>
+        <button class="nav-link" data-page="arsip"><span class="nav-icon">▣</span> Arsip</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span>💡</span><p><b>Jangan sampai tertinggal!</b><br>Periksa informasi kelas secara berkala.</p></div>
+        <button id="aboutNav" class="nav-link" data-page="tentang"><span class="nav-icon">ⓘ</span> Tentang TMC</button>
+        <div class="sidebar-user"><div class="avatar">8I</div><div><b>Siswa Kelas 8I</b><small>Akses kelas aktif</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-button mobile-menu" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb"><span>Ruang Kelas</span><b>/</b><strong id="crumbCurrent">Beranda</strong></div>
+        <div class="topbar-actions">
+          <div class="date-chip"><span>☀</span><span id="todayLabel"></span></div>
+          <button id="adminOpen" class="btn btn-outline btn-admin"><span>✦</span> Mode Admin</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section id="page-beranda" class="page active-page">
+          <div class="welcome-banner">
+            <div class="welcome-copy"><span class="mini-pill">✦ SEMANGAT BELAJAR!</span><h1>Halo, teman-teman <span>8I!</span> 👋</h1><p>Semua informasi kelas ada di sini. Cek tugas, pelajari materi, dan tetap terhubung bersama teman-teman.</p><div class="welcome-meta"><span>📚 Tahun pelajaran 2026/2027</span><span>•</span><span>Semester Genap</span></div></div>
+            <div class="welcome-art" aria-hidden="true"><div class="art-circle"></div><div class="art-book"><b>8I</b><small>KEEP<br>GROWING</small></div><div class="art-pencil">✎</div><div class="art-star star-1">✦</div><div class="art-star star-2">✧</div><div class="art-plant">❋</div></div>
+          </div>
+
+          <div class="section-heading"><div><p class="eyebrow">PINTASAN</p><h2>Mau cari apa hari ini?</h2></div><span class="heading-aside">Pilih yang kamu butuhkan ✨</span></div>
+          <div class="quick-grid">
+            <button class="quick-card quick-purple" data-page="tugas"><span class="quick-emoji">📝</span><span><b>Daftar Tugas</b><small>Cek tugas & deadline</small></span><i>↗</i></button>
+            <button class="quick-card quick-pink" data-page="materi"><span class="quick-emoji">📚</span><span><b>Materi & Catatan</b><small>Belajar kapan saja</small></span><i>↗</i></button>
+            <button class="quick-card quick-blue" data-page="mapel"><span class="quick-emoji">🎒</span><span><b>Mata Pelajaran</b><small>Jelajahi semua mapel</small></span><i>↗</i></button>
+            <button class="quick-card quick-yellow" data-page="arsip"><span class="quick-emoji">🗂️</span><span><b>Arsip Kelas</b><small>Temukan postingan lama</small></span><i>↗</i></button>
+          </div>
+
+          <div class="home-columns">
+            <section class="panel latest-panel"><div class="panel-heading"><div><p class="eyebrow">UPDATE KELAS</p><h2>Informasi terbaru</h2></div><button class="text-link" data-page="mapel">Lihat semua <span>→</span></button></div><div id="latestPosts" class="post-list"></div></section>
+            <aside class="right-stack">
+              <section class="announcement-card"><div class="announcement-top"><span class="announcement-icon">📣</span><span class="mini-pill light-pill">PENGUMUMAN</span></div><h3>Ruang informasi kelas 8I</h3><p>Periksa website ini secara berkala agar tidak ketinggalan tugas, materi, atau pengumuman terbaru.</p><div class="announcement-footer">Dari kita, untuk kita <span>♡</span></div></section>
+              <section class="panel deadline-panel"><div class="panel-heading"><div><p class="eyebrow">JANGAN TERLUPA</p><h2>Deadline terdekat</h2></div><span class="tiny-icon">⏰</span></div><div id="upcomingList" class="upcoming-list"></div></section>
+            </aside>
+          </div>
+          <footer class="page-footer">Dibuat untuk keluarga besar kelas 8I <span>♥</span> <small>KELAS 8I TMC</small></footer>
+        </section>
+
+        <section id="page-mapel" class="page">
+          <div class="page-intro"><div><p class="eyebrow">BELAJAR BARENG</p><h1>Mata Pelajaran <span>🎒</span></h1><p>Pilih mata pelajaran untuk melihat tugas, materi, catatan, dan pengumumannya.</p></div><div class="intro-sticker">📖<small>Explore<br>& learn!</small></div></div>
+          <div id="subjectGrid" class="subject-grid"></div>
+        </section>
+
+        <section id="page-tugas" class="page">
+          <div class="page-intro"><div><p class="eyebrow">ATUR WAKTU, ATUR PRIORITAS</p><h1>Daftar Tugas <span>📝</span></h1><p>Semua tugas kelas dalam satu tempat. Jangan lupa perhatikan deadline-nya!</p></div><div class="intro-sticker pink-sticker">✅<small>One step<br>at a time</small></div></div>
+          <div class="filter-panel"><div class="filter-tabs" id="taskTabs"><button class="filter-tab active" data-filter="all">Semua</button><button class="filter-tab" data-filter="active">Belum lewat deadline</button><button class="filter-tab" data-filter="overdue">Deadline lewat</button></div><select id="taskSubjectFilter" class="select-control"><option value="all">Semua mata pelajaran</option></select></div>
+          <div id="taskList" class="content-card-grid"></div>
+        </section>
+
+        <section id="page-materi" class="page">
+          <div class="page-intro"><div><p class="eyebrow">SIMPAN DAN PELAJARI</p><h1>Materi & Catatan <span>📚</span></h1><p>Dokumentasi materi dan catatan agar bisa dibuka kembali saat dibutuhkan.</p></div><div class="intro-sticker blue-sticker">✏️<small>Learn<br>together</small></div></div>
+          <div class="filter-panel"><div class="filter-tabs" id="learningTabs"><button class="filter-tab active" data-filter="all">Semua</button><button class="filter-tab" data-filter="materi">Materi</button><button class="filter-tab" data-filter="catatan">Catatan</button></div><select id="learningSubjectFilter" class="select-control"><option value="all">Semua mata pelajaran</option></select></div>
+          <div id="learningList" class="content-card-grid"></div>
+        </section>
+
+        <section id="page-kalender" class="page">
+          <div class="page-intro"><div><p class="eyebrow">CATAT TANGGAL PENTING</p><h1>Kalender Tugas <span>🗓️</span></h1><p>Daftar deadline tugas yang akan datang.</p></div><div class="intro-sticker yellow-sticker">📅<small>Stay<br>organized</small></div></div>
+          <div class="panel calendar-panel"><div class="panel-heading"><div><p class="eyebrow">AGENDA KELAS</p><h2>Jadwal deadline</h2></div><span class="calendar-month" id="calendarMonth"></span></div><div id="calendarList" class="calendar-list"></div></div>
+        </section>
+
+        <section id="page-arsip" class="page">
+          <div class="page-intro"><div><p class="eyebrow">DOKUMENTASI KELAS</p><h1>Arsip Kelas <span>🗂️</span></h1><p>Postingan yang sudah diarsipkan tetap bisa ditemukan di sini.</p></div><div class="intro-sticker green-sticker">📦<small>Keep<br>memories</small></div></div>
+          <div class="filter-panel archive-filters"><select id="archiveSubjectFilter" class="select-control"><option value="all">Semua mata pelajaran</option></select><select id="archiveMonthFilter" class="select-control"><option value="all">Semua tanggal</option></select></div>
+          <div id="archiveList" class="content-card-grid"></div>
+        </section>
+
+        <section id="page-tentang" class="page">
+          <div class="page-intro"><div><p class="eyebrow">KENALAN DENGAN TMC</p><h1>Tentang TMC <span>💜</span></h1><p>Tempat kecil untuk membantu kita tetap terhubung dengan kegiatan belajar di kelas.</p></div><div class="intro-sticker">💌<small>Made with<br>care</small></div></div>
+          <div class="about-layout"><div class="panel about-main"><div class="about-logo">8I<span>TMC</span></div><h2>Tidak hadir bukan berarti tertinggal.</h2><p>KELAS 8I TMC (Tugas, Materi, dan Catatan) dirancang sebagai pusat informasi dan dokumentasi pembelajaran kelas 8I.</p><p>Di sini, siswa dapat menemukan informasi tugas, materi, catatan, serta pengumuman kelas dalam satu tempat.</p><div class="about-values"><div><b>01</b><span>Mudah ditemukan</span></div><div><b>02</b><span>Tersusun rapi</span></div><div><b>03</b><span>Bisa diakses bersama</span></div></div></div><div class="about-side"><div class="about-quote">“Belajar jadi lebih mudah saat kita saling membantu.” <span>♡</span></div><div class="panel"><p class="eyebrow">INFORMASI</p><h3>KELAS 8I TMC</h3><p class="muted">Tugas, Materi, dan Catatan</p><div class="about-info-row"><span>👥</span> Khusus siswa kelas 8I</div><div class="about-info-row"><span>🔒</span> Menggunakan kode akses kelas</div><div class="about-info-row"><span>💻</span> Dapat dibuka melalui HP dan komputer</div></div></div></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div id="modalLayer" class="modal-layer hidden" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section id="modalContent" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
